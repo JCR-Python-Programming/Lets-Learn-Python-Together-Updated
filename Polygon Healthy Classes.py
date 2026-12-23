@@ -556,7 +556,7 @@ instance = (
   Polygon_class(RGB[0],polygons[0],shape_sides[0]).return_value()[1],
   Polygon_class(RGB[0],polygons[0],shape_sides[0]).return_value()[2])
 
-print(instance[0],instance[1]+'The red',instance[2],'has',instance[3])  # non formatted string
+print(instance[0]+instance[1]+'The red',instance[2],'has',instance[3])  # non formatted string
 
 print(f'{instance[0]}{instance[1]}The red {instance[2]} has {instance[3]}')  # the new f' string format
 
@@ -586,9 +586,333 @@ instance = (
   Polygon_class('','','').return_value()[1],
   Polygon_class('','','').return_value()[2])
 
-print(instance[0],instance[1]+'The red',instance[2],'has',instance[3])  # non formatted string
+print(instance[0]+instance[1]+'The red',instance[2],'has',instance[3])  # non formatted string
 
 print(f'{instance[0]}{instance[1]}The red {instance[2]} has {instance[3]}')  # the new f' string format
+
+input('\nPress Enter to exit this program example: ')
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+class Colour_class:
+
+  '''My Colour_class'''  # documentation payload/description block
+
+  __slots__ = ('colour',)  # __slots__ optimizes memory and performance
+
+  def __init__(self,colour):  # two parameters
+
+    self.colour = colour  # one explicit attribute property
+
+class Polygon_class:
+
+  '''My Polygon_class'''  # documentation payload/description block
+
+  __slots__ = ('polygon',)  # __slots__ optimizes memory and performance
+
+  def __init__(self, polygon):  # two parameters
+
+    self.polygon = polygon  # one explicit attribute property
+
+class Sides_class:
+
+  '''My Sides_class'''  # documentation payload/description block
+
+  __slots__ = ('sides',)  # __slots__ optimizes memory and performance
+
+  def __init__(self,sides):  # two parameters
+
+    self.sides = sides  # one explicit attribute property
+
+class Child_class:
+
+  '''My Child_class'''  # documentation payload/description block
+
+  def __init__(self,colour,polygon,sides):  # four parameters
+
+    Colour_class.__init__(self,colour)
+    Polygon_class.__init__(self,polygon)
+    Sides_class.__init__(self,sides)
+
+double_line_break = '\n\n'
+
+instance = (
+  getattr(Colour_class,'__doc__')+double_line_break,
+  getattr(Polygon_class,'__doc__')+double_line_break,
+  getattr(Sides_class,'__doc__')+double_line_break,
+  getattr(Child_class,'__doc__')+double_line_break,
+
+  getattr(Colour_class(RGB[0]),'colour','Sorry! Attribute not found:'),
+  getattr(Polygon_class(polygons[0]),'polygon','Sorry! Attribute not found:'),
+  getattr(Sides_class(shape_sides[0]),'sides','Sorry! Attribute not found:'),
+
+  getattr(Child_class(RGB[0],polygons[0],shape_sides[0]),'colour','Sorry! Attribute not found:'),
+  getattr(Child_class(RGB[0],polygons[0],shape_sides[0]),'polygon','Sorry! Attribute not found:'),
+  getattr(Child_class(RGB[0],polygons[0],shape_sides[0]),'sides','Sorry! Attribute not found:'))
+
+print(instance[0]+instance[4]+'The red',instance[5],'has',instance[6])  # non formatted string
+
+print(instance[0]+instance[7]+'The red',instance[8],'has',instance[9])  # non formatted string
+
+print(f'{instance[0]}{instance[4]}The red {instance[5]} has {instance[6]}')  # the new f' string format
+
+print(f'{instance[0]}{instance[7]}The red {instance[8]} has {instance[9]}')  # the new f' string format
+
+input('\nPress Enter to exit this program example: ')
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+class Colour_class:
+
+  '''My Colour_class'''  # documentation payload/description block
+
+  __slots__ = ('colour',)  # __slots__ optimizes memory and performance
+
+  def __init__(self,colour):  # two parameters
+
+    self.colour = RGB[0]  # one implicit attribute property
+
+class Polygon_class:
+
+  '''My Polygon_class'''  # documentation payload/description block
+
+  __slots__ = ('polygon',)  # __slots__ optimizes memory and performance
+
+  def __init__(self, polygon):  # two parameters
+
+    self.polygon = polygons[0]  # one implicit attribute property
+
+class Sides_class:
+
+  '''My Sides_class'''  # documentation payload/description block
+
+  __slots__ = ('sides',)  # __slots__ optimizes memory and performance
+
+  def __init__(self,sides):  # two parameters
+
+    self.sides = shape_sides[0]  # one implicit attribute property
+
+class Child_class:
+
+  '''My Child_class'''  # documentation payload/description block
+
+  def __init__(self,colour,polygon,sides):  # four parameters
+
+    Colour_class.__init__(self,colour)
+    Polygon_class.__init__(self,polygon)
+    Sides_class.__init__(self,sides)
+
+double_line_break = '\n\n'
+
+instance = (
+  getattr(Colour_class,'__doc__')+double_line_break,
+  getattr(Polygon_class,'__doc__')+double_line_break,
+  getattr(Sides_class,'__doc__')+double_line_break,
+  getattr(Child_class,'__doc__')+double_line_break,
+
+  getattr(Colour_class(''),'colour','Sorry! Attribute not found:'),
+  getattr(Polygon_class(''),'polygon','Sorry! Attribute not found:'),
+  getattr(Sides_class(''),'sides','Sorry! Attribute not found:'),
+
+  getattr(Child_class('','',''),'colour','Sorry! Attribute not found:'),
+  getattr(Child_class('','',''),'polygon','Sorry! Attribute not found:'),
+  getattr(Child_class('','',''),'sides','Sorry! Attribute not found:'))
+
+print(instance[0]+instance[4]+'The red',instance[5],'has',instance[6])  # non formatted string
+
+print(instance[0]+instance[7]+'The red',instance[8],'has',instance[9])  # non formatted string
+
+print(f'{instance[0]}{instance[4]}The red {instance[5]} has {instance[6]}')  # the new f' string format
+
+print(f'{instance[0]}{instance[7]}The red {instance[8]} has {instance[9]}')  # the new f' string format
+
+input('\nPress Enter to exit this program example: ')
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+class Colour_class:
+
+  '''My Colour_class'''  # documentation payload/description block
+
+  __slots__ = ('colour',)  # __slots__ optimizes memory and performance
+
+  def __init__(self,colour):  # two parameters
+
+    self.colour = colour  # one explicit attribute property
+
+  def return_value_one(self):  # one parameter
+
+    return self.colour  # return explicit attribute property values
+
+class Polygon_class(Colour_class):
+
+  '''My Polygon_class'''  # documentation payload/description block
+
+  __slots__ = ('polygon',)  # __slots__ optimizes memory and performance
+
+  def __init__(self, polygon):  # two parameters
+
+    self.polygon = polygon   # one explicit attribute property
+
+  def return_value_two(self):  # one parameter
+
+    return self.polygon  # return explicit attribute property values
+
+class Sides_class(Polygon_class):
+
+  '''My Sides_class'''  # documentation payload/description block
+
+  __slots__ = ('sides',)  # __slots__ optimizes memory and performance
+
+  def __init__(self,sides):  # two parameters
+
+    self.sides = sides   # one explicit attribute property
+
+  def return_value_three(self):  # one parameter
+
+    return self.sides  # return explicit attribute property values
+
+class Child_class(Sides_class):
+
+  '''My Child_class'''  # documentation payload/description block
+
+  def __init__(self,colour, polygon,sides):  # four parameters
+
+    Colour_class.__init__(self, colour)
+    Polygon_class.__init__(self, polygon)
+    Sides_class.__init__(self, sides)
+
+    super().__init__(sides)
+
+double_line_break = '\n\n'
+
+instance = (
+  getattr(Colour_class,'__doc__')+double_line_break,
+  getattr(Polygon_class,'__doc__')+double_line_break,
+  getattr(Sides_class,'__doc__')+double_line_break,
+  getattr(Child_class,'__doc__')+double_line_break,
+
+  getattr(Colour_class(RGB[0]),'colour','Sorry! Attribute not found:'),
+  getattr(Polygon_class(polygons[0]),'polygon','Sorry! Attribute not found:'),
+  getattr(Sides_class(shape_sides[0]),'sides','Sorry! Attribute not found:'),
+
+  getattr(Child_class(RGB[0],polygons[0],shape_sides[0]),'colour','Sorry! Attribute not found:'),
+  getattr(Child_class(RGB[0],polygons[0],shape_sides[0]),'polygon','Sorry! Attribute not found:'),
+  getattr(Child_class(RGB[0],polygons[0],shape_sides[0]),'sides','Sorry! Attribute not found:'),
+
+  Colour_class(RGB[0]).return_value_one(),
+  Polygon_class(polygons[0]).return_value_two(),
+  Sides_class(shape_sides[0]).return_value_three(),
+
+  Child_class(RGB[0],polygons[0],shape_sides[0]).return_value_one(),
+  Child_class(RGB[0],polygons[0],shape_sides[0]).return_value_two(),
+  Child_class(RGB[0],polygons[0],shape_sides[0]).return_value_three())
+
+print(instance[0]+instance[4]+'The red',instance[5],'has',instance[6])  # non formatted string
+
+print(instance[0]+instance[7]+'The red',instance[8],'has',instance[9])  # non formatted string
+
+print(instance[0]+instance[10]+'The red',instance[11],'has',instance[12])  # non formatted string
+
+print(instance[0]+instance[13]+'The red',instance[14],'has',instance[15])  # non formatted string
+
+print(f'{instance[0]}{instance[4]}The red {instance[5]} has {instance[6]}')  # the new f' string format
+
+print(f'{instance[0]}{instance[7]}The red {instance[8]} has {instance[9]}')  # the new f' string format
+
+print(f'{instance[0]}{instance[10]}The red {instance[11]} has {instance[12]}')  # the new f' string format
+
+print(f'{instance[0]}{instance[13]}The red {instance[14]} has {instance[15]}')  # the new f' string format
+
+input('\nPress Enter to exit this program example: ')
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+class Colour_class:
+
+  '''My Colour_class'''  # documentation payload/description block
+
+  __slots__ = ('colour',)  # __slots__ optimizes memory and performance
+
+  def __init__(self,colour):  # two parameters
+
+    self.colour = RGB[0]   # one implicit attribute property
+
+  def return_value_one(self):  # one parameter
+
+    return self.colour  # return implicit attribute property values
+
+class Polygon_class(Colour_class):
+
+  '''My Polygon_class'''  # documentation payload/description block
+
+  __slots__ = ('polygon',)  # __slots__ optimizes memory and performance
+
+  def __init__(self, polygon):  # two parameters
+
+    self.polygon = polygons[0]  # one implicit attribute property
+
+  def return_value_two(self):  # one parameter
+
+    return self.polygon  # return implicit attribute property values
+
+class Sides_class(Polygon_class):
+
+  '''My Sides_class'''  # documentation payload/description block
+
+  __slots__ = ('sides',)  # __slots__ optimizes memory and performance
+
+  def __init__(self,sides):  # two parameters
+
+    self.sides = shape_sides[0]  # one implicit attribute property
+
+  def return_value_three(self):  # one parameter
+
+    return self.sides  # return implicit attribute property values
+
+class Child_class(Sides_class):
+
+  '''My Child_class'''  # documentation payload/description block
+
+  def __init__(self,colour, polygon,sides):  # four parameters
+
+    Colour_class.__init__(self, colour)
+    Polygon_class.__init__(self, polygon)
+    Sides_class.__init__(self, sides)
+
+    super().__init__(sides)
+
+double_line_break = '\n\n'
+
+instance = (
+  getattr(Colour_class,'__doc__')+double_line_break,
+  getattr(Polygon_class,'__doc__')+double_line_break,
+  getattr(Sides_class,'__doc__')+double_line_break,
+  getattr(Child_class,'__doc__')+double_line_break,
+
+  getattr(Colour_class(''),'colour','Sorry! Attribute not found:'),
+  getattr(Polygon_class(''),'polygon','Sorry! Attribute not found:'),
+  getattr(Sides_class(''),'sides','Sorry! Attribute not found:'),
+
+  getattr(Child_class('','',''),'colour','Sorry! Attribute not found:'),
+  getattr(Child_class('','',''),'polygon','Sorry! Attribute not found:'),
+  getattr(Child_class('','',''),'sides','Sorry! Attribute not found:'),
+
+  Colour_class('').return_value_one(),
+  Polygon_class('').return_value_two(),
+  Sides_class('').return_value_three(),
+
+  Child_class('','','').return_value_one(),
+  Child_class('','','').return_value_two(),
+  Child_class('','','').return_value_three())
+
+print(instance[0]+instance[4]+'The red',instance[5],'has',instance[6])  # non formatted string
+
+print(instance[0]+instance[7]+'The red',instance[8],'has',instance[9])  # non formatted string
+
+print(instance[0]+instance[10]+'The red',instance[11],'has',instance[12])  # non formatted string
+
+print(instance[0]+instance[13]+'The red',instance[14],'has',instance[15])  # non formatted string
+
+print(f'{instance[0]}{instance[4]}The red {instance[5]} has {instance[6]}')  # the new f' string format
+
+print(f'{instance[0]}{instance[7]}The red {instance[8]} has {instance[9]}')  # the new f' string format
+
+print(f'{instance[0]}{instance[10]}The red {instance[11]} has {instance[12]}')  # the new f' string format
+
+print(f'{instance[0]}{instance[13]}The red {instance[14]} has {instance[15]}')  # the new f' string format
 
 input('\nPress Enter to exit this program example: ')
 
