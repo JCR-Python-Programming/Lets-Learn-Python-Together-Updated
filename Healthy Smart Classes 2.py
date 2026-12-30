@@ -1178,7 +1178,7 @@ print(getattr(Polygon_class(RGB[0],polygons[0],shape_sides[0]),'side','Sorry! At
 # Well folks. I had reached my limit! All my Python videos, I created are
 # a constant progression of my own understanding of Python, since my
 # ninth year into it on Christmas day, 2017. That was the year my friend
-# Brian introduced me to the little Cozmo robot, when Aki launched it.
+# Brian introduced me to the little Cozmo robot, when Anki launched it.
 # That was such a surprise seeing this little robot. I couldn't wait to
 # reverse engineer it. However, I didn't have it for very long. To make
 # this part of the story short. That robot became a cellphone sham,
